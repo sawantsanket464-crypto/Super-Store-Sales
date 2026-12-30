@@ -2,8 +2,6 @@
 Interactive Sales Dashboard built using Power BI for data analysis and visualization.
 # Super Store Sales Analysis & 15-Day Forecasting Dashboard
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 ## 📌 Project Overview
 This interactive **Power BI** dashboard provides a comprehensive analysis of **Super Store** retail operations, tracking overall revenue, profitability, shipping efficiency, and regional performance. In addition to historical trends, the report features a **15-day sales forecast** to support short-term inventory and resource planning.
@@ -30,21 +28,21 @@ A high-level summary of business performance with interactive region slicers (`C
 * **YoY Performance:** Monthly Sales and Profit comparisons for **2019 vs. 2020**.
 * **Geospatial Map:** Sales and profit distribution across North America by state.
 
-> ![Dashboard Overview](Screenshot%202026-12-30%20193113.jpg)
+
 
 ### 2. Seasonal Trends (`Sales Trends`)
 Analyzes historical sales progression across quarters and months to identify peak demand periods.
 * Clear seasonal growth pattern with significant spikes during **Q3 and Q4**, driven by year-end consumer demand.
 * Projected overall growth of **10% to 15%** in the upcoming quarter based on historical momentum.
 
-> ![Sales Trends](Screenshot%202026-12-30%20190839.jpg)
+
 
 ### 3. Short-Term Forecast (`Sales Forecast`)
 Delivers a **15-day daily sales forecast** alongside state-level sales breakdowns.
 * **Top Performing States:** California ($0.34M), New York ($0.19M), Texas ($0.12M), Washington ($0.09M), Pennsylvania ($0.08M).
 * Forecasts steady short-term demand with minor daily fluctuations, enabling proactive inventory management.
 
-> ![Sales Forecast](Screenshot%202026-12-30%20190848.jpg)
+
 
 ---
 
