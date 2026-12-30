@@ -58,6 +58,10 @@ Delivers a **15-day daily sales forecast** alongside state-level sales breakdown
 * Power BI Report (`.pbix`) — Complete interactive dashboard file.
 
 ---
+<img width="1917" height="977" alt="Screenshot 2026-12-30 193113" src="https://github.com/user-attachments/assets/1b112613-4470-489d-bbc1-d71dbbf61901" />
+<img width="1920" height="971" alt="Screenshot 2026-12-30 190848" src="https://github.com/user-attachments/assets/7665d404-b005-4c64-8157-33141335d132" />
+<img width="1920" height="980" alt="Screenshot 2026-12-30 190839" src="https://github.com/user-attachments/assets/dbc97e50-2fa0-4db3-8d5c-4911879d541f" />
+
 
 ## 👤 Author
 **Sanket Sawant**  
